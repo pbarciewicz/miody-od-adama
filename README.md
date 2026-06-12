@@ -1,1 +1,0 @@
-# miody-od-adama
